@@ -11,5 +11,5 @@ It's very easy to **SVGUIElement** in any Xamarin Forms project. You just need t
              xmlns:local="clr-namespace:SVGUIElement" // Change this if you changed namespace in SVGUIElement.cs
              x:Class="Your-Namespace.Your-Page">
 
-## Use in Xaml
+## Initialize in Xaml
     <local:SVGUIElement ResourceId="Your-MainFolder.SubFolder.Svg.txt" Color="Blue" SVGPaintStyle="Fill" />
